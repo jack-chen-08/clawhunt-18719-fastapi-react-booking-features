@@ -1,0 +1,271 @@
+{
+  "schema": "clawhunt/source-manifest-v1",
+  "package": "投标_18719/交付包",
+  "generated_by": "python3 verify_sources.py --write",
+  "excludes": [
+    "source-manifest.json",
+    "verification-artifacts/",
+    "__pycache__/",
+    ".pytest_cache/",
+    "*.pyc"
+  ],
+  "fileCount": 51,
+  "totalBytes": 172994,
+  "files": [
+    {
+      "relpath": "01_requirement/需求说明.md",
+      "bytes": 10951,
+      "sha256": "ffebd0f3e35a3f0f1ceadc10e7e913506d69c5ef7c9f38a1438aee4d354f3bff"
+    },
+    {
+      "relpath": "02_starter/README.md",
+      "bytes": 870,
+      "sha256": "fd5fae2f1029f5ff1c0965bb2327acbcf6eacabe6ec1d1c274940e896d28c860"
+    },
+    {
+      "relpath": "02_starter/app/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relpath": "02_starter/app/main.py",
+      "bytes": 3421,
+      "sha256": "dc7f0e8578ea8740360ab94f33d71c84db5d759d54ff09d8b3b7ca26f488e06f"
+    },
+    {
+      "relpath": "02_starter/app/pricing.py",
+      "bytes": 2431,
+      "sha256": "51fa3f41c57b278dddf1cd5afd1d2b1134565bf6927588b4527ed6ff9bea4298"
+    },
+    {
+      "relpath": "02_starter/app/seed.py",
+      "bytes": 7068,
+      "sha256": "bbfb65c08841a1e01b97224604c8b1de038fbbda4acceb0b91571aaf602e9298"
+    },
+    {
+      "relpath": "02_starter/app/store.py",
+      "bytes": 673,
+      "sha256": "06041ecf8df7f1b49554a2847790d857ea9652626d178202676b07e78419c27f"
+    },
+    {
+      "relpath": "02_starter/docs/api.md",
+      "bytes": 1513,
+      "sha256": "1b38a92d0d3c8fdb4795e2424c693f9d089d856d4a96031e606e3b980df59273"
+    },
+    {
+      "relpath": "02_starter/docs/功能缺口.md",
+      "bytes": 1301,
+      "sha256": "538c0da9476bba1932d4a62dcd5a24bf9730273a1ccc2437ee45f19c8040f1f4"
+    },
+    {
+      "relpath": "02_starter/frontend/index.html",
+      "bytes": 285,
+      "sha256": "6e801414e961151e3b7dc7ab4825ee2aa8a1a5f9679125826aa2cefe5b2f10e3"
+    },
+    {
+      "relpath": "02_starter/frontend/package.json",
+      "bytes": 321,
+      "sha256": "eed62616df16a6b3bd01f416b9b59e6000ab3d1e5e27102a99126de86ab1427e"
+    },
+    {
+      "relpath": "02_starter/frontend/src/App.jsx",
+      "bytes": 3631,
+      "sha256": "75844b76a93867b7b507b2480f688122f6b433e3f6b0941b28177df4e46aef3c"
+    },
+    {
+      "relpath": "02_starter/frontend/src/api.js",
+      "bytes": 1253,
+      "sha256": "a34fd6be59b312bb9c9fc0b80482c04694ff53fb9340dbda652e47edc829a068"
+    },
+    {
+      "relpath": "02_starter/frontend/src/main.jsx",
+      "bytes": 165,
+      "sha256": "d079027bc51e08558bd11b70fb19a1913cba8fa93bda7a2b5f2bf66eea483abe"
+    },
+    {
+      "relpath": "02_starter/frontend/vite.config.js",
+      "bytes": 194,
+      "sha256": "bb9eff385610324de3fa0389a4f7b87eb7f72ad098a2ec3d926eae1e38b03a60"
+    },
+    {
+      "relpath": "02_starter/requirements.txt",
+      "bytes": 53,
+      "sha256": "09ce38c97da4cdb9043ca64f0b77dbcecc5be3a25d3e90f28d12c4df415675e6"
+    },
+    {
+      "relpath": "03_reference/FIX_LOG.md",
+      "bytes": 2103,
+      "sha256": "cf99cdabe48d5c1fd35aa8a2708172a9690a6ac0a2c37137d08683efb82c8e4a"
+    },
+    {
+      "relpath": "03_reference/README.md",
+      "bytes": 870,
+      "sha256": "fd5fae2f1029f5ff1c0965bb2327acbcf6eacabe6ec1d1c274940e896d28c860"
+    },
+    {
+      "relpath": "03_reference/STARTER_TO_REFERENCE.diff",
+      "bytes": 11058,
+      "sha256": "e7c394c284912ed827333124418053ababcddd68f63b7e2b3a72fc81fecce0b1"
+    },
+    {
+      "relpath": "03_reference/app/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "relpath": "03_reference/app/main.py",
+      "bytes": 11164,
+      "sha256": "911335559b31fd12c2ec78c94295ff72358efcc952bf8ff96307470949e07850"
+    },
+    {
+      "relpath": "03_reference/app/pricing.py",
+      "bytes": 2801,
+      "sha256": "4f27e53b32b6f97cf55969a6e7b657e6b8cde792a8df172fa7dc8fb9f834c591"
+    },
+    {
+      "relpath": "03_reference/app/rules.py",
+      "bytes": 9168,
+      "sha256": "04818a81ad32e28994f5e9164ecdc5d5b00811a9348cc42439a984f68595cf27"
+    },
+    {
+      "relpath": "03_reference/app/seed.py",
+      "bytes": 7068,
+      "sha256": "bbfb65c08841a1e01b97224604c8b1de038fbbda4acceb0b91571aaf602e9298"
+    },
+    {
+      "relpath": "03_reference/app/store.py",
+      "bytes": 673,
+      "sha256": "06041ecf8df7f1b49554a2847790d857ea9652626d178202676b07e78419c27f"
+    },
+    {
+      "relpath": "03_reference/docs/api.md",
+      "bytes": 1513,
+      "sha256": "1b38a92d0d3c8fdb4795e2424c693f9d089d856d4a96031e606e3b980df59273"
+    },
+    {
+      "relpath": "03_reference/docs/功能缺口.md",
+      "bytes": 1301,
+      "sha256": "538c0da9476bba1932d4a62dcd5a24bf9730273a1ccc2437ee45f19c8040f1f4"
+    },
+    {
+      "relpath": "03_reference/frontend/index.html",
+      "bytes": 285,
+      "sha256": "6e801414e961151e3b7dc7ab4825ee2aa8a1a5f9679125826aa2cefe5b2f10e3"
+    },
+    {
+      "relpath": "03_reference/frontend/package.json",
+      "bytes": 321,
+      "sha256": "eed62616df16a6b3bd01f416b9b59e6000ab3d1e5e27102a99126de86ab1427e"
+    },
+    {
+      "relpath": "03_reference/frontend/src/App.jsx",
+      "bytes": 3631,
+      "sha256": "75844b76a93867b7b507b2480f688122f6b433e3f6b0941b28177df4e46aef3c"
+    },
+    {
+      "relpath": "03_reference/frontend/src/api.js",
+      "bytes": 1253,
+      "sha256": "a34fd6be59b312bb9c9fc0b80482c04694ff53fb9340dbda652e47edc829a068"
+    },
+    {
+      "relpath": "03_reference/frontend/src/main.jsx",
+      "bytes": 165,
+      "sha256": "d079027bc51e08558bd11b70fb19a1913cba8fa93bda7a2b5f2bf66eea483abe"
+    },
+    {
+      "relpath": "03_reference/frontend/vite.config.js",
+      "bytes": 194,
+      "sha256": "bb9eff385610324de3fa0389a4f7b87eb7f72ad098a2ec3d926eae1e38b03a60"
+    },
+    {
+      "relpath": "03_reference/requirements.txt",
+      "bytes": 53,
+      "sha256": "09ce38c97da4cdb9043ca64f0b77dbcecc5be3a25d3e90f28d12c4df415675e6"
+    },
+    {
+      "relpath": "04_verifier/README.md",
+      "bytes": 2690,
+      "sha256": "96e5fe60a486595f3b0e0a49124902367a9ee45a637358a35ffd04283d3860ac"
+    },
+    {
+      "relpath": "04_verifier/conftest.py",
+      "bytes": 376,
+      "sha256": "a44add1b67c5ced9dbce1306852c5bcf34adafcce7c0c0cc76d79c92b52f0268"
+    },
+    {
+      "relpath": "04_verifier/helpers.py",
+      "bytes": 374,
+      "sha256": "e6cb7f95d92aced12ca103d3766c5476555c06073fcd454fcf5284057ea79f84"
+    },
+    {
+      "relpath": "04_verifier/test_01_regression.py",
+      "bytes": 4651,
+      "sha256": "bb8678b2beebc8ed6058675c8a98b70f9c4c705c224462016f55d7cf3b2d5988"
+    },
+    {
+      "relpath": "04_verifier/test_02_f1.py",
+      "bytes": 4663,
+      "sha256": "8bf4b269bb5e9ead464de0491c5555a27b5a663719b3418b31a8585f1a8281b0"
+    },
+    {
+      "relpath": "04_verifier/test_03_f2.py",
+      "bytes": 5907,
+      "sha256": "5274cbda87864b0dee761c2c1fc298c133f94c0f729f20f6fc51770b5c8896ca"
+    },
+    {
+      "relpath": "04_verifier/test_04_f3.py",
+      "bytes": 6827,
+      "sha256": "203a81b5076dbd36648e13e2e62fa97cc3cd43d6dddf8d701f48567050740ecc"
+    },
+    {
+      "relpath": "04_verifier/test_05_f4.py",
+      "bytes": 4249,
+      "sha256": "b6bd53d53ca2ef796adabf3a805d121f76b26470ca2f497a8001199938fb3707"
+    },
+    {
+      "relpath": "04_verifier/test_06_f5.py",
+      "bytes": 3774,
+      "sha256": "8cd4466f4ae7513eeaee0dc6435a4b3fe4e3254b8902b636cda2d67a4274bdc2"
+    },
+    {
+      "relpath": "04_verifier/test_07_frontend.py",
+      "bytes": 3119,
+      "sha256": "d2e9413d9334154d421195da832118aa3020c9ccf0abd202642de7a50e7a4bf1"
+    },
+    {
+      "relpath": "05_license/licenses/fastapi-LICENSE.txt",
+      "bytes": 1086,
+      "sha256": "4ec89ffc81485b97fec584b2d4a961032eeffe834453894fd9c1274906cc744e"
+    },
+    {
+      "relpath": "05_license/licenses/react-LICENSE.txt",
+      "bytes": 1088,
+      "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    },
+    {
+      "relpath": "05_license/授权说明.md",
+      "bytes": 1277,
+      "sha256": "44cb422eb6e4ab7cb46dcaf682f93615a80b54abbf04ae11096bcf8748826f29"
+    },
+    {
+      "relpath": "RUN_LOG.md",
+      "bytes": 12960,
+      "sha256": "8499b4be32148a9a618e805bd6cffad4999318a18791c51db10001d2c72cf14a"
+    },
+    {
+      "relpath": "STARTER_TO_REFERENCE.diff",
+      "bytes": 11058,
+      "sha256": "e7c394c284912ed827333124418053ababcddd68f63b7e2b3a72fc81fecce0b1"
+    },
+    {
+      "relpath": "scripts/run_matrix.py",
+      "bytes": 17055,
+      "sha256": "a2db297dc098af18b8f3804c31ff4c42cd33aa104758ce663bd15f8d7acfccc3"
+    },
+    {
+      "relpath": "verify_sources.py",
+      "bytes": 4089,
+      "sha256": "91b176f35b85e9ebee5f03affcd5fe92320ad42e0dcfaa7c40bd8caefda559b4"
+    }
+  ]
+}
